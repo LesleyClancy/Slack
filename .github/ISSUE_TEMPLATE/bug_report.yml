@@ -1,0 +1,48 @@
+name: Bug 报告
+description: 报告一个可复现的缺陷
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 感谢反馈。请写清怎么复现，方便直接定位。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题
+      description: 实际发生了什么？
+      placeholder: 打开页面后，预期的内容没有出现。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望
+      description: 你认为应该发生什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开……
+        2. 点击……
+        3. 看到……
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境
+      description: 系统、浏览器或相关版本。
+      placeholder: Windows 11，Chrome 131
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充
+      description: 日志、截图说明或其他线索。
+    validations:
+      required: false
